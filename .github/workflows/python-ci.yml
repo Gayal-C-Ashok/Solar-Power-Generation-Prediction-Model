@@ -26,17 +26,11 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+        pip install pytest
 
-    - name: Run Python compile check
-      shell: bash
+    - name: Run tests with pytest
       run: |
-        set -e
-        py_files=$(git ls-files "*.py") || true
-        if [ -n "$py_files" ]; then
-          python -m py_compile $py_files
-        else
-          echo "No python files to check"
-        fi
+        pytest -q
 
     - name: Show short repo summary
       run: |
