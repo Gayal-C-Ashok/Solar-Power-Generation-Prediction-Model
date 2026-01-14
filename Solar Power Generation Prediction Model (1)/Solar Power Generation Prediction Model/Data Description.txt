@@ -1,0 +1,20 @@
+GPVS-Faults: Experimental Data for fault scenarios in grid-connected PV systems under MPPT and IPPT modes
+
+Overview:
+The Grid-connected PV System Faults (GPVS-Faults) data are collected from lab experiments of faults in a PV microgrid system. Experiment scenario, including photovoltaic array faults; inverter faults; grid anomalies; feedback sensor fault; and MPPT controller faults of various severity. GPVS-Faults data can be used to design/ validate/ compare various algorithms of fault detection/ diagnosis/ classification for PV system protection and reactive maintenance.
+
+Description: 
+The faults were introduced manually halfway during the experiments. The high-frequency measurements are noisy; with disturbances and variations of temperature and insolation during and between the experiments; MPPT/IPPT modes have adverse effects on the detection of low-magnitude faults. After critical faults, the operation is interrupted and the system may shut-down; the challenge is to detect the faults before a total failure.
+
+
+Time: Time in seconds, average sampling T_s=9.9989 μs.
+Ipv: PV array current measurement. 
+Vpv: PV array voltage measurement.  
+Vdc: DC voltage measurement. 
+ia, ib, ic: 3-Phase current measurements. 
+va, vb, vc: 3-Phase voltage measurements.
+Iabc: Current magnitude.  
+If: Current frequency.
+Vabc: Voltage magnitude.  
+Vf: Voltage frequency.	
+Defecitive/Non Defective: {0: Non-Defective, 1: Defective}
